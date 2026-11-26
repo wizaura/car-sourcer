@@ -14,6 +14,7 @@ const navigation = [
     { label: "Our Process", href: "#process" },
     { label: "Countries We Serve", href: "#countries" },
     { label: "Contact", href: "#contact" },
+    { label: "Articles", href: "/blogs" },
 ];
 
 const destinations = [
