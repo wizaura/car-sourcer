@@ -6,6 +6,7 @@ export default defineCliConfig({
     dataset: 'production'
   },
   deployment: {
+    appId: 'l42c0fwtn3osd4yhjgid0w3p',
     autoUpdates: true,
   },
 })
